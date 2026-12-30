@@ -76,6 +76,6 @@ The app looks for a new version once a day and downloads it in the background. P
 
 ## Good to know
 
-- It does not start by itself at login. After restarting your Mac, open the app once so overnight work can run.
+- To have it open by itself after restarting your Mac, switch on Settings > **Open at login**. Otherwise open the app once so overnight work can run.
 - It keeps working in the background after you close the window. If you remove the app, restart your Mac to stop it.
 - Online AI models in place of Ollama are not available yet.
