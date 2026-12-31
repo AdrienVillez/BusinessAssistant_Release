@@ -69,6 +69,7 @@ The AI runs on your Mac, and your business details and results are saved there. 
 - searches, sent only to the search services you switch on
 - ordinary visits to the web pages it reads
 - a daily check here for a newer version
+- a little usage data to find bugs, once you have pressed OK on the notice in the app: see [Privacy](PRIVACY.md)
 
 ## Updates
 
